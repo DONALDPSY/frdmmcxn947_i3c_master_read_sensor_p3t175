@@ -1,0 +1,9 @@
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/arch/arm/CMSIS/Core/Include/core_cm33.h:2358:22:__NVIC_EnableIRQ	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/arch/arm/CMSIS/Core/Include/core_cm33.h:2555:22:__NVIC_SetPriority	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/drivers/common/fsl_common_arm.h:714:24:EnableIRQ	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb.c:156:12:FMSTR_ExampleUsbInit	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb.c:193:19:_FMSTR_UsbTxFunction	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb.c:217:21:USB_DeviceCdcVcomCallback	48	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb.c:478:21:USB_DeviceCallback	40	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb.c:570:6:USB1_HS_IRQHandler	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb.c:595:13:USB_DeviceIsrEnable	16	static

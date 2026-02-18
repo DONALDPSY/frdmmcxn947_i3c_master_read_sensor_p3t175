@@ -1,0 +1,14 @@
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:134:19:_FMSTR_SerialUsbInit	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:154:13:_FMSTR_SerialUsbEnableTx	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:165:13:_FMSTR_SerialUsbEnableRx	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:176:13:_FMSTR_SerialUsbEnableTxInterrupt	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:186:13:_FMSTR_SerialUsbEnableTransmitCompleteInterrupt	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:196:13:_FMSTR_SerialUsbEnableRxInterrupt	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:206:19:_FMSTR_SerialUsbIsTransmitRegEmpty	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:239:19:_FMSTR_SerialUsbIsReceiveRegFull	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:258:19:_FMSTR_SerialUsbIsTransmitterActive	4	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:269:13:_FMSTR_SerialUsbPutChar	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:293:19:_FMSTR_SerialUsbGetChar	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:310:13:_FMSTR_SerialUsbFlush	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:335:6:FMSTR_SerialUsbRegisterAppFunctions	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/drivers/mcuxsdk/serial/freemaster_serial_usb.c:346:6:FMSTR_SerialUsbProcessEvent	32	static

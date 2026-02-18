@@ -1,0 +1,4 @@
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb_device_descriptor.c:332:14:USB_DeviceGetDeviceDescriptor	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb_device_descriptor.c:350:14:USB_DeviceGetConfigurationDescriptor	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb_device_descriptor.c:372:14:USB_DeviceGetStringDescriptor	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/freemaster/src/support/mcuxsdk_usb/freemaster_usb_device_descriptor.c:424:14:USB_DeviceSetSpeed	32	static

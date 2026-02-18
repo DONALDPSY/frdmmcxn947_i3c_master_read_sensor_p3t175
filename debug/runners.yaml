@@ -1,0 +1,30 @@
+# Available runners configured by board.cmake.
+runners:
+- linkserver
+- jlink
+
+# Default flash runner if --runner is not given.
+flash-runner: linkserver
+
+# Default debug runner if --runner is not given.
+debug-runner: linkserver
+
+# Common runner configuration values.
+config:
+  board_dir: D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947
+  # Build outputs:
+  bin_file: i3c_master_read_sensor_p3t1755_cm33_core0.bin
+  elf_file: i3c_master_read_sensor_p3t1755_cm33_core0.elf
+  hex_file: i3c_master_read_sensor_p3t1755_cm33_core0.hex
+  # Host tools:
+  gdb: C:/NXP/MCUXpressoIDE_25.6.136/ide/tools/bin/arm-none-eabi-gdb.exe
+
+# Runner specific arguments
+args:
+  linkserver:
+    - --dt-flash=y
+    - --device=MCXN947:FRDM-MCXN947
+    - --core=cm33_core0
+  jlink:
+    - --dt-flash=y
+    - --device=MCXN947_M33_0

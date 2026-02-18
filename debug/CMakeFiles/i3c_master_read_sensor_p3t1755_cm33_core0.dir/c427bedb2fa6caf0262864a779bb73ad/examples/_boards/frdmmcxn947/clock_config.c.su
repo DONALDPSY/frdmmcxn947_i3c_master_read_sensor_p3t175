@@ -1,0 +1,7 @@
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/devices/MCX/MCXN/MCXN947/drivers/fsl_clock.h:1492:20:CLOCK_EnableClock	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947/clock_config.c:54:6:BOARD_InitBootClocks	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947/clock_config.c:90:6:BOARD_BootClockFRO12M	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947/clock_config.c:157:6:BOARD_BootClockFROHF48M	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947/clock_config.c:230:6:BOARD_BootClockFROHF144M	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947/clock_config.c:308:6:BOARD_BootClockPLL150M	48	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/_boards/frdmmcxn947/clock_config.c:400:6:BOARD_BootClockPLL100M	48	static

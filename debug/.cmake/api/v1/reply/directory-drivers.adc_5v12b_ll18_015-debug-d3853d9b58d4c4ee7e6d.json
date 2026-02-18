@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "drivers/adc_5v12b_ll18_015",
+		"source" : "D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/drivers/adc_5v12b_ll18_015"
+	}
+}

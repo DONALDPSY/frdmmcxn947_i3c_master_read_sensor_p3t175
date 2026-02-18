@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rtos/freertos/freertos-drivers/lpuart",
+		"source" : "D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/rtos/freertos/freertos-drivers/lpuart"
+	}
+}

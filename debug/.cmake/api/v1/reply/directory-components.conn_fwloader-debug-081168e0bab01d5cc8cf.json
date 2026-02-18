@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "components/conn_fwloader",
+		"source" : "D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/components/conn_fwloader"
+	}
+}

@@ -1,0 +1,11 @@
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/drivers/gpio/fsl_gpio.h:345:20:GPIO_PinWrite	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/drivers/gpio/fsl_gpio.h:427:24:GPIO_PinRead	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:81:13:i3c_master_callback	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:108:13:GPIO_Init	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:133:13:LED_Off_All	8	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:144:13:LED_Set_Color	16	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:168:16:Button_Debounce	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:221:10:I3C_WriteSensor	64	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:262:10:I3C_ReadSensor	64	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:303:10:p3t1755_set_dynamic_address	48	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/examples/driver_examples/i3c/master_read_sensor_p3t1755/i3c_master_read_sensor_p3t1755.c:353:5:main	64	static

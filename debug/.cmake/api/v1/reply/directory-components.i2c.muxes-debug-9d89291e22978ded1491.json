@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "components/i2c/muxes",
+		"source" : "D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/components/i2c/muxes"
+	}
+}

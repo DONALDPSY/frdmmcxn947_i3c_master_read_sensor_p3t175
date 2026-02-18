@@ -1,0 +1,16 @@
+{
+  "version": "25.3",
+  "toolchainPath": "C:/NXP/MCUXpressoIDE_25.6.136/ide/tools",
+  "linkedProjects": [],
+  "trustZoneType": "none",
+  "multicoreType": "none",
+  "projectType": "sdk-v2-repository",
+  "projectName": "frdmmcxn947_i3c_master_read_sensor_p3t1755_cm33_core0",
+  "sdk": {
+    "version": "25.12.0",
+    "path": "d:\\nxp\\temp\\SDK_25_12_00_FRDM-MCXN947",
+    "boardId": "frdmmcxn947",
+    "deviceId": "MCXN947",
+    "coreId": "cm33_core0"
+  }
+}

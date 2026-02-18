@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "components/mt48lc4m16a2",
+		"source" : "D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/components/mt48lc4m16a2"
+	}
+}

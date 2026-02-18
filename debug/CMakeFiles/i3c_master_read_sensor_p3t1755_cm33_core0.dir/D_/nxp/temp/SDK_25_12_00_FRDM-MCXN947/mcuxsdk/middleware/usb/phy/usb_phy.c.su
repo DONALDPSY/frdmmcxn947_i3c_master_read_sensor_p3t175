@@ -1,0 +1,5 @@
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/usb/phy/usb_phy.c:14:7:USB_EhciPhyGetBase	32	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/usb/phy/usb_phy.c:72:10:USB_EhciPhyInit	32	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/usb/phy/usb_phy.c:137:10:USB_EhciLowPowerPhyInit	32	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/usb/phy/usb_phy.c:196:6:USB_EhciPhyDeinit	24	static
+D:/nxp/temp/SDK_25_12_00_FRDM-MCXN947/mcuxsdk/middleware/usb/phy/usb_phy.c:224:6:USB_EhcihostPhyDisconnectDetectCmd	24	static
